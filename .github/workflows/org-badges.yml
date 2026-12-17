@@ -16,8 +16,21 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-
+  
     steps:
+      - name: Debug repository structure
+        run: |
+          echo "Current directory:"
+          pwd
+      
+          echo "Repository contents:"
+          ls -la
+      
+          echo "Scripts directory:"
+          ls -la scripts/ || true
+      
+          echo "Find generator:"
+          find . -name "update-org-readme.mjs"
       - name: Checkout organization profile
         uses: actions/checkout@v4
 
