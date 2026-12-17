@@ -30,7 +30,7 @@ jobs:
           ls -la scripts/ || true
       
           echo "Find generator:"
-          find . -name "update-org-readme.mjs"
+          find . -name "update-org-readme.js"
       - name: Checkout organization profile
         uses: actions/checkout@v4
 
@@ -40,7 +40,7 @@ jobs:
           node-version: 22
 
       - name: Generate organization badges
-        run: node scripts/update-org-readme.mjs
+        run: node .github/scripts/update-org-readme.js
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           ORG_NAME: ${{ github.repository_owner }}
