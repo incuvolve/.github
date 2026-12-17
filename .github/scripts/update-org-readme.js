@@ -54,10 +54,13 @@ function badge(label, value, color = "blue") {
 }
 
 const allRepos = await getRepositories();
-
 const repos = allRepos.filter(
-  repo => !repo.fork && !repo.archived
+  (repo) =>
+    !repo.fork &&
+    !repo.archived &&
+    repo.name !== ".github"
 );
+
 
 const totalStars = repos.reduce(
   (sum, repo) => sum + repo.stargazers_count, 0
