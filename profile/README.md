@@ -17,8 +17,8 @@ This is the GitHub page of incuvolve.
 
 ## Organization Statistics
 
-![Repositories](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/orgs/ORG&query=$.public_repos&label=Public%20Repositories)
+![Repositories](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/orgs/incuvolve&query=$.public_repos&label=Public%20Repositories)
 
-![Stars](https://img.shields.io/github/stars/ORG/REPOSITORY?style=flat)
+![Stars](https://img.shields.io/github/stars/incuvolve/REPOSITORY?style=flat)
 
-![Forks](https://img.shields.io/github/forks/ORG/REPOSITORY?style=flat)
+![Forks](https://img.shields.io/github/forks/incuvolve/REPOSITORY?style=flat)
