@@ -27,7 +27,7 @@ jobs:
           node-version: 22
 
       - name: Generate organization badges
-        run: node .github/scripts/update-org-readme.mjs
+        run: node scripts/update-org-readme.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           ORG_NAME: ${{ github.repository_owner }}
